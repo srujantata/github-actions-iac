@@ -17,3 +17,7 @@ Reusable GitHub Actions workflows for Terraform IaC automation. Zero long-lived 
 ## Skills Demonstrated
 
 `GitHub Actions` · `OIDC` · `DevSecOps` · `Terraform automation` · `Zero-trust CI/CD`
+
+---
+
+> POC config — destroy when done, see [aws-eks-platform/COST.md](../aws-eks-platform/COST.md)
